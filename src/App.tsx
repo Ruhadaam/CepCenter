@@ -130,9 +130,11 @@ export function App() {
         <header className="sticky top-0 z-30 border-b border-border/80 bg-card/85 backdrop-blur-md">
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3">
             <div className="flex items-center gap-2.5">
-              <div className="flex size-8 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-blue-600 text-white shadow-sm shadow-indigo-500/25">
-                <Smartphone className="size-4" />
-              </div>
+              <img
+                src="/app-icon.png"
+                alt="CepCenter"
+                className="size-8 rounded-xl shadow-sm shadow-indigo-500/20"
+              />
               <h1 className="text-base font-semibold tracking-tight text-foreground">
                 CepCenter
               </h1>
